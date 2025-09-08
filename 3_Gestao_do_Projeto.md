@@ -36,9 +36,22 @@ Utilizamos o framework ágil **Scrum**, com 4 sprints e entregas semanais. Todo 
 
 ---
 
-##  Jira
+## 📈 Gráficos de Burndown (por Sprint)
 
-> <img width="1289" height="364" alt="image" src="https://github.com/user-attachments/assets/1584c62d-121b-4554-a0f4-fdd0e562913e" />
+**Sprint 1** 
+<img width="1616" height="863" alt="image" src="https://github.com/user-attachments/assets/e7b99b5f-1c3c-470a-80e6-ed060329b42e" />  
+
+
+**Sprint 2**
+<img width="1620" height="862" alt="image" src="https://github.com/user-attachments/assets/bac01986-57f9-438c-a4db-09a944a81b66" /> 
+
+
+**Sprint 3**  
+<img width="1619" height="864" alt="image" src="https://github.com/user-attachments/assets/00c25f53-27e2-4b4e-892a-46571f32dfc1" />  
+
+
+**Sprint 4**  
+<img width="1614" height="863" alt="image" src="https://github.com/user-attachments/assets/6b07c7ba-5f6c-4468-80e0-8446f32c2dcd" /> 
 
 ---
 
